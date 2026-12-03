@@ -21,3 +21,7 @@ pytest
 
 # Motor de reglas CLIPS
 clipspy>=1.0.6
+
+# Razonamiento impreciso y control difuso
+scikit-fuzzy
+networkx
